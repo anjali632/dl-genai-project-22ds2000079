@@ -1,7 +1,7 @@
 # SurfaceGuard AI: Industrial Surface Defect Segmentation (tentative)
 
 **Course:** Introduction to DL and GenAI Project [BSDA2001P] – T3 2026
-**Name:** Your Full Name
+**Name:** Anjali Mishra
 **Roll No / ID:** 22ds2000079
 
 ## Project overview
