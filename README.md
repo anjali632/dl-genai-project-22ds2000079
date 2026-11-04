@@ -12,22 +12,27 @@ For every test image and defect type, the model outputs a run-length encoded (RL
 
 ## Repository structure
 ```
-├── notebooks/   # milestone notebooks and the final notebook
-├── src/         # train.py, inference.py, utils.py
-├── reports/     # milestone reports and the final report (PDF)
-├── models/      # links / notes for trained models (weights stored on Kaggle Hub)
+├── notebooks/ # milestone notebooks and the final notebook
+├── src/ # train.py, inference.py, utils.py
+├── reports/ # final report (PDF)
+├── models/ # notes for trained models (weights stored on Kaggle Hub)
 ├── requirements.txt
 └── README.md
 ```
 
-## Branching workflow
-- `main` – latest stable version of the project.
-- `milestone-1`, `milestone-2`, `milestone-3` – all work for each milestone is done
-  in its own branch, then merged into `main`. Milestone branches are never deleted.
+
+## Workflow
+- All work is committed to `main`, milestone by milestone.
+- Each milestone adds its notebook to `notebooks/` and updates the progress table below.
+
+## Progress
+
+| Milestone | Topic | Notebook | Kaggle score |
+|---|---|---|---|
+| 1 | Data understanding, defect exploration & metrics | notebooks/milestone-1.ipynb | 0.30 (baseline) |
+| 2 | Segmentation pipeline, 3-stage U-Net from scratch | notebooks/Milestone-2.ipynb | 0.45286 |
+| 3 | Transfer learning: ResNet-34 & EfficientNet-B0 U-Nets | notebooks/Milestone-3.ipynb | 0.55618 |
 
 ## Links
 - Kaggle notebook: `DL-22ds2000079-notebook-t32026`
 - Weights & Biases project: `22ds2000079-t32026`
-
-## Status
-Repository set up. Code, notebooks and reports will be added milestone by milestone.
