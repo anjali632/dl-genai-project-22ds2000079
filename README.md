@@ -37,4 +37,4 @@ For every test image and defect type, the model outputs a run-length encoded (RL
 
 ## Links
 - Kaggle notebook: `DL-22ds2000079-notebook-t32026`
-- Weights & Biases project: `22ds2000079-t32026`
+- Weights & Biases project: https://wandb.ai/22ds2000079-iit-madras-foundation/22ds2000079-t32026
