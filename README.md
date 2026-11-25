@@ -32,6 +32,8 @@ For every test image and defect type, the model outputs a run-length encoded (RL
 | 1 | Data understanding, defect exploration & metrics | notebooks/milestone-1.ipynb | 0.30 (baseline) |
 | 2 | Segmentation pipeline, 3-stage U-Net from scratch | notebooks/Milestone-2.ipynb | 0.45286 |
 | 3 | Transfer learning: ResNet-34 & EfficientNet-B0 U-Nets | notebooks/Milestone-3.ipynb | 0.55618 |
+| 4 | Training improvements & model optimization | notebooks/Milestone-4.ipynb | 0.69 |
+| 5 | Post-processing, TTA & ensembling | notebooks/Milestone-5.ipynb | 0.70 |
 
 ## Links
 - Kaggle notebook: `DL-22ds2000079-notebook-t32026`
